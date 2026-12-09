@@ -1,4 +1,4 @@
-FROM alpine:3.19.0
+FROM alpine:3.25.0
 
 COPY sig /usr/local/bin/sig
 RUN chmod +x /usr/local/bin/sig
